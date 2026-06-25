@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "982539659576",
+    "project_id": "registration-form-bd9ca",
+    "storage_bucket": "registration-form-bd9ca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982539659576:android:aa2a4353b9254e69f0f9cd",
+        "android_client_info": {
+          "package_name": "com.example.training"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuAquy1uQAShTRQeCC7NCKyhAX8FbagN4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
